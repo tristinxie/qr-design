@@ -11,6 +11,26 @@ A native macOS app for creating custom QR codes with logos, photo mosaics, gradi
 - Text and images above and below the QR code, with adjustable typography and spacing.
 - Maximum error correction and scan verification before export.
 
+## Demos
+
+### GitHub · Text and color
+
+Custom fonts, text colors, spacing, and a warm background.
+
+<img src="docs/images/github.png" width="720" alt="QRDesign with a GitHub QR code, navy modules, cream background, and custom text controls">
+
+### YouTube · Shape mosaic
+
+A play-button image forms a mosaic with adjustable coverage, strength, and detail.
+
+<img src="docs/images/youtube.png" width="720" alt="QRDesign with a YouTube QR code shaped around a red play-button mosaic and its image controls">
+
+### Instagram · Custom gradient
+
+Three custom colors blend diagonally across circular modules, with matching captions.
+
+<img src="docs/images/instagram.png" width="720" alt="QRDesign with an Instagram QR code and orange, pink, and purple gradient controls">
+
 ## Requirements
 
 - macOS 14 or later on Apple Silicon.
