@@ -1,0 +1,17 @@
+# Generated apps, test images, compiler caches and release archives
+/build/
+/dist/
+/Generated-QRs/
+*.app/
+*.zip
+*.o
+*.dSYM/
+
+# Local editor / macOS files
+.DS_Store
+._*
+.vscode/
+.idea/
+*.xcuserstate
+.env
+.env.*
